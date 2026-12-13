@@ -1,8 +1,11 @@
 # ECO346 Assignment 2, Fall 2026 (Section B)
 
 **Registration number:** FA24-BED-084
+
 **Focus country:** Barbados (BRB)
+
 **Other countries:** El Salvador (SLV), Thailand (THA), Ireland (IRL), Malawi (MWI), plus Pakistan (PAK) as the common benchmark
+
 **Language:** Python (Google Colab / Jupyter)
 
 The code is in `code/eco346_a2_084.ipynb` and the figures are in `figures/` as SVG files.
