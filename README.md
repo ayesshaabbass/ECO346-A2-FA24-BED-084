@@ -13,7 +13,7 @@ The code is in `code/eco346_a2_084.ipynb` and the figures are in `figures/` as S
 **Note on standard deviations:** all standard deviations in Question 4 are sample standard deviations (divisor n − 1).
 
 
-## Question 1: Ranking the world three ways
+## Question 1: Ranking the world three ways 
 
 ![Figure 1](figures/fig1_slopegraph.svg)
 
