@@ -19,7 +19,7 @@ The code is in `code/eco346_a2_084.ipynb` and the figures are in `figures/` as S
 
 **World ranks of my focus country (Barbados), out of 137:** I1 = **78**, I2 = **77**, I3 = **72**
 
-Changing the ingredients moved ranks more than changing the formula. The formula change (I1 → I2) is small because the five indicators are highly correlated: in my heatmap, life expectancy and GDP per capita have a Spearman correlation of 0.86. A country strong on one tends to be strong on the others so averaging them differently barely changes the order. Adding women's labour force participation (I1 → I3) matters more because it is uncorrelated with the rest (between −0.07 and 0.13). Pakistan, with a score of only 0.24, fell 12 places while Barbados rose 6. 
+Changing the ingredients moved ranks more than changing the formula. The formula change (I1 → I2) is small because the five indicators are highly correlated: in my heatmap, life expectancy and GDP per capita have a Spearman correlation of 0.86. A country strong on one tends to be strong on the others so averaging them differently barely changes the order. Adding women's labor force participation (I1 → I3) matters more because it is uncorrelated with the rest (between −0.07 and 0.13). Pakistan, with a score of only 0.24, fell 12 places while Barbados rose 6. 
 Caveat: A rank gives only an order, not the distance between countries. Barbados (78th) and Thailand (71st) are seven places apart yet their I1 scores differ by just 0.03 (0.774 against 0.800). Ranks also depend on which indicators are chosen.
 
 
@@ -30,13 +30,13 @@ Caveat: A rank gives only an order, not the distance between countries. Barbados
 
 ![Figure 2b](figures/fig2b_profiles.svg)
 
-**Least correlated indicator:** women's labour force participation (`lfp_female`)
+**Least correlated indicator:** women's labor force participation (`lfp_female`)
 
-**(i)** Women's labour force participation is the least correlated indicator, with correlations between −0.07 and 0.13 against the others. The other five indicators mostly measure overall development, so adding it brings in new information and the index no longer measures a single thing. Pakistan, for example, fell 12 places when it was added.
+**(i)** Women's labor force participation is the least correlated indicator, with correlations between −0.07 and 0.13 against the others. The other five indicators mostly measure overall development, so adding it brings in new information and the index no longer measures a single thing. Pakistan, for example, fell 12 places when it was added.
 
-**(ii)** Malawi breaks the pattern. Ireland scores 1.00 on GDP per capita and 0.78 on tertiary enrollment, against Malawi's 0.42 and about 0.03. Yet on women's labour force participation Malawi (0.585) is almost level with Ireland (0.598).
+**(ii)** Malawi breaks the pattern. Ireland scores 1.00 on GDP per capita and 0.78 on tertiary enrollment, against Malawi's 0.42 and about 0.03. Yet on women's labor force participation Malawi (0.585) is almost level with Ireland (0.598).
 
-**(iii)** Parallel coordinates make it easy to compare the six countries on one indicator such as Malawi and Ireland on tertiary enrollment. They make it hard to separate Barbados, Thailand and Ireland on under-5 survival, where the lines overlap and every country at women's labour force participation, where the points bunch together.
+**(iii)** Parallel coordinates make it easy to compare the six countries on one indicator such as Malawi and Ireland on tertiary enrollment. They make it hard to separate Barbados, Thailand and Ireland on under-5 survival, where the lines overlap and every country at women's labor force participation, where the points bunch together.
 
 
 
